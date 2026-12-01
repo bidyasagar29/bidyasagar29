@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T12:49:50+00:00",
+  "generated_at": "2026-12-01T20:18:39+00:00",
   "source": "github-graphql",
   "range": {
-    "from": "2025-12-01",
-    "to": "2026-11-30"
+    "from": "2025-12-02",
+    "to": "2026-12-01"
   },
   "total": 7,
   "active_days": 3,
@@ -14,11 +14,6 @@
     "count": 5
   },
   "monthly": [
-    {
-      "month": "2025-12",
-      "label": "DEC",
-      "count": 0
-    },
     {
       "month": "2026-01",
       "label": "JAN",
@@ -73,14 +68,14 @@
       "month": "2026-11",
       "label": "NOV",
       "count": 5
+    },
+    {
+      "month": "2026-12",
+      "label": "DEC",
+      "count": 0
     }
   ],
   "days": [
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-02",
       "count": 0,
@@ -1898,6 +1893,11 @@
     },
     {
       "date": "2026-11-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-01",
       "count": 0,
       "level": 0
     }
